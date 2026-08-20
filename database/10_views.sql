@@ -14,7 +14,7 @@ GO
 -- operacional en una consulta reutilizable.
 -- =====================================================
 
-CREATE VIEW dbo.vw_ResumenPedidos
+CREATE OR ALTER VIEW dbo.vw_ResumenPedidos
 AS
 SELECT
     p.PedidoID,
